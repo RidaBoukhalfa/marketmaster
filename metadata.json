@@ -1,0 +1,7 @@
+{
+  "name": "MarketMaster - Admin & Seller Management",
+  "description": "A comprehensive multi-user platform for admins to manage sellers and for sellers to manage inventory and sales tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
